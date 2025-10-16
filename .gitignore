@@ -1,0 +1,4 @@
+## Arquivos que não devem subir para o git
+.env
+node_modules/
+.vercel
